@@ -5,6 +5,7 @@ import HeroSection from "@/components/ui/HeroSection/HeroSection";
 import Line from "@/components/ui/Line/Line";
 import WhereWeBuild from "@/components/ui/WhereWeBuild/WhereWeBuild";
 import Image from "next/image";
+import { getProjectDetails } from "@/lib/data";
 
 export const metadata = {
   title: "Territories We Serve | Vincitore Group",
@@ -46,7 +47,8 @@ export const metadata = {
   },
 };
 
-export default function TerritoryPage() {
+export default async function TerritoryPage() {
+  const projects = await getProjectDetails();
   return (
     <main className="mb-20">
       <HeroSection
@@ -58,7 +60,11 @@ export default function TerritoryPage() {
         ]}
         image={"/projects/vincitore-vintage/VincitoreVintage-1.jpg"}
       />
-      <LocationSection title="Territories We Serve" CTABtn={false} />
+      <LocationSection
+        title="Territories We Serve"
+        CTABtn={false}
+        projects={projects}
+      />
       <Line />
       <DirectContacts />
       <Line />

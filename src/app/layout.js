@@ -5,6 +5,7 @@ import Navbar from "@/components/layout/Navbar/Navbar";
 import "leaflet/dist/leaflet.css";
 import { ToastContainer } from "react-toastify";
 import { Analytics } from "@vercel/analytics/next";
+import SiteChrome from "@/components/layout/SiteChrome";
 
 const BricolageGrotesque = Bricolage_Grotesque({
   subsets: ["latin"],
@@ -32,12 +33,16 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body className={`${BricolageGrotesque.className} bg-background`}>
-        <Navbar />
+        <SiteChrome>
+          <Navbar />
+        </SiteChrome>
         {children}
         <Analytics />
 
         {/* <ToastContainer position="bottom-right" autoClose={3000} /> */}
-        <Footer />
+        <SiteChrome>
+          <Footer />
+        </SiteChrome>
       </body>
     </html>
   );

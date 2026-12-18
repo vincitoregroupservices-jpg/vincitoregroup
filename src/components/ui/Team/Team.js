@@ -1,10 +1,9 @@
 "use client";
 import React, { useState, useRef, useEffect } from "react";
-import { teamMembers } from "../../../../public/teamMembers";
 import TeamMember from "@/components/cards/TeamMember/TeamMember";
 import Image from "next/image";
 
-const Team = () => {
+const Team = ({ members: teamMembers = [] }) => {
   const [expanded, setExpanded] = useState(false);
   const [maxHeight, setMaxHeight] = useState("350px");
   const contentRef = useRef(null);
@@ -49,7 +48,7 @@ const Team = () => {
         <div className={`absolute w-full h-full bg-linear-to-b from-lighter to-gold-light top-0 left-0 rounded-3xl  pointer-events-none ${expanded ? "opacity-0" : "opacity-90"}`}/>
         {teamMembers.map((member, index) => (
           <TeamMember
-            key={index}
+            key={member.id ?? index}
             name={member.name}
             role={member.role}
             image={member.image}

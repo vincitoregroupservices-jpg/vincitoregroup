@@ -5,9 +5,8 @@ import SectionTitle from "@/components/ui/SectionTitle/SectionTitle";
 import React, { useRef, useEffect } from "react";
 import styles from "./OurSignatureDevelopments.module.css";
 import CTASection from "@/components/ui/CTASection/CTASection";
-import { projectData } from "@/lib/projectsData";
 
-const OurSignatureDevelopments = () => {
+const OurSignatureDevelopments = ({ projects: projectData = [] }) => {
   const carouselRef = useRef(null);
 
   // Number of items to duplicate at start and end

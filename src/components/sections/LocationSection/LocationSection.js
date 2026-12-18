@@ -8,7 +8,6 @@ import Link from "next/link";
 import Button from "@/components/ui/Button/Button";
 import Section from "@/components/ui/Section/Section";
 import SectionTitle from "@/components/ui/SectionTitle/SectionTitle";
-import projectData from "@/data/projectData";
 
 // ✅ Dynamically import react-leaflet components (client-side only)
 const MapContainer = dynamic(
@@ -27,7 +26,7 @@ const Popup = dynamic(() => import("react-leaflet").then((mod) => mod.Popup), {
   ssr: false,
 });
 
-const LocationSection = ({ title, CTABtn }) => {
+const LocationSection = ({ title, CTABtn, projects: projectData = [] }) => {
   const [currentLocation, setCurrentLocation] = useState("");
   const [showIframe, setShowIframe] = useState(false);
   const [isClient, setIsClient] = useState(false);
@@ -99,7 +98,7 @@ const LocationSection = ({ title, CTABtn }) => {
         <div className="flex flex-col gap-4 w-full md:w-1/2 h-[500px] overflow-y-auto pr-2 snap-y snap-mandatory relative">
           {projectData.map((loc, index) => (
             <div
-              key={index}
+              key={loc.slug || index}
               onClick={() => handleLocationClick(loc.locationEmbed)}
               className="flex gap-5 bg-gold-lighter p-3.5 rounded-lg cursor-pointer snap-start"
             >
@@ -148,9 +147,11 @@ const LocationSection = ({ title, CTABtn }) => {
                 url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
                 attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
               />
-              {projectData.map((site, index) => (
+              {projectData
+                .filter((site) => site.coordinates)
+                .map((site, index) => (
                 <Marker
-                  key={index}
+                  key={site.slug || index}
                   position={[site.coordinates.lat, site.coordinates.lng]}
                   icon={redIcon}
                 >

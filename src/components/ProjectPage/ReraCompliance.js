@@ -11,15 +11,17 @@ const RERACompliance = ({ project }) => {
       <SectionTitle text="RERA Compliance" />
       <div className="bg-gold-lighter-2 rounded-xl flex flex-col md:flex-row gap-5 md:gap-20 items-center justify-center p-6 md:p-8">
         {/* QR Code */}
-        <div className="flex justify-center items-center bg-white rounded-md">
-          <Image
-            src={`/Rera_QR/${project.rera.qr}`}
-            alt="RERA QR Code"
-            width={500}
-            height={500}
-            className="h-[200px] w-[200px] object-contain rounded-2xl"
-          />
-        </div>
+        {project.rera.qr && (
+          <div className="flex justify-center items-center bg-white rounded-md">
+            <Image
+              src={project.rera.qr}
+              alt="RERA QR Code"
+              width={500}
+              height={500}
+              className="h-[200px] w-[200px] object-contain rounded-2xl"
+            />
+          </div>
+        )}
 
         {/* Details */}
         <div className="flex flex-col items-center md:items-start gap-1">

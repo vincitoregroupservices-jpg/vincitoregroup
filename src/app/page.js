@@ -6,6 +6,7 @@ import WhyChooseVincitoreGroup from "@/components/sections/WhyChooseVincitoreGro
 import HeroSection from "@/components/ui/HeroSection/HeroSection";
 import Line from "@/components/ui/Line/Line";
 import InvestPopup from "../components/ui/InvetPopup/InvetPopup";
+import { getProjectCards, getProjectDetails } from "@/lib/data";
 
 export const metadata = {
   title: "Vincitore Group - Your Vision, Our Foundation!",
@@ -73,7 +74,11 @@ export const metadata = {
 };
 
 // ✅ Page Component
-export default function Home() {
+export default async function Home() {
+  const [cards, details] = await Promise.all([
+    getProjectCards(),
+    getProjectDetails(),
+  ]);
   return (
     <main>
       <HeroSection
@@ -88,9 +93,13 @@ export default function Home() {
       />
       <Stats1 />
       <Line />
-      <OurSignatureDevelopments />
+      <OurSignatureDevelopments projects={cards} />
       <Line />
-      <LocationSection title="Where We Shape the Future" CTABtn={true} />
+      <LocationSection
+        title="Where We Shape the Future"
+        CTABtn={true}
+        projects={details}
+      />
       <Line />
       <WhyChooseVincitoreGroup />
       <Line />
