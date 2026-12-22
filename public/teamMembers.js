@@ -4,11 +4,11 @@ export const teamMembers = [
     role: "Director",
     image: "/team/Jems-Patoliya.png",
   },
-  {
-    name: "Mr. Upendra Patel",
-    role: "Director",
-    image: "/team/Upendra-Patel.png",
-  },
+  // {
+  //   name: "Mr. Upendra Patel",
+  //   role: "Director",
+  //   image: "/team/Upendra-Patel.png",
+  // },
   {
     name: "Mr. Prashant Modi",
     role: "Director & Marketing Head",
@@ -21,12 +21,12 @@ export const teamMembers = [
     role: "Director",
     image: "/team/Sudhir-Kachhadiya.png",
   },
-  {
-    name: "Mr. Manish Jagani",
-    role: "Director",
-    image: "/team/Manish-Jagani.png",
-  },
-  { name: "Mr. Umesh Patel", role: "Director", image: "/team/Umesh-Patel.png" },
+  //{
+    //name: "Mr. Manish Jagani",
+    //role: "Director",
+    //image: "/team/Manish-Jagani.png",
+  //},
+  //{ name: "Mr. Umesh Patel", role: "Director", image: "/team/Umesh-Patel.png" },
   {
     name: "Mr. Ghanshyam Gediya",
     role: "Director",
@@ -39,11 +39,11 @@ export const teamMembers = [
     role: "Director",
     image: "/team/Aakash-Gediya.png",
   },
-  {
-    name: "Mr. Rashik Hirpara",
-    role: "Director & Civil Work Head",
-    image: "/team/Rashik-Hirpara.png",
-  },
+  // {
+  //   name: "Mr. Rashik Hirpara",
+  //   role: "Director & Civil Work Head",
+  //   image: "/team/Rashik-Hirpara.png",
+  // },
   {
     name: "Mr. Bhavesh Patoliya",
     role: "Site In-Charge",
