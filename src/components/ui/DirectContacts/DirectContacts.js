@@ -35,6 +35,11 @@ const projects = [
     phones: ["+91 9512 808 909"],
     location: "New Vastral",
   },
+  {
+    name: "Vincitore The Crest",
+    phones: ["+91 9512 808 909"],
+    location: "Hathijan",
+  },
 ];
 
 // Card Component

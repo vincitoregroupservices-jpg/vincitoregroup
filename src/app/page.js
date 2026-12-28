@@ -8,9 +8,9 @@ import Line from "@/components/ui/Line/Line";
 import InvestPopup from "../components/ui/InvetPopup/InvetPopup";
 
 export const metadata = {
-  title: "Vincitore Group - Your Vision, Our Foundation!",
+  title: "Vincitore Group | Flats, Bungalows & Shops in Ahmedabad",
   description:
-    "Vincitore Group builds premium residential and commercial projects in Ahmedabad. Discover luxury, quality, and trust with Vincitore Group’s signature developments.",
+    "Real estate developer in Ahmedabad. 2, 3 & 4 BHK flats, 5 BHK bungalows, shops and showrooms in Hathijan, Vastral, New Vatva, Hanspura and Raipur.",
   keywords: [
     "Vincitore Group",
     "Luxury Construction Company Ahmedabad",
@@ -41,19 +41,17 @@ export const metadata = {
     "Shops for sale in Ahmedabad",
     "Commercial building Ahmedabad",
     "Corporate offices Ahmedabad",
-    "Falts in Ahmedabad",
+    "Flats in Ahmedabad",
   ],
   openGraph: {
     title: "Vincitore Group | Luxury Construction Company in Ahmedabad",
     description:
       "Transforming dreams into timeless architectural landmarks across Ahmedabad. Explore our premium projects today.",
-    url: "https://vincitoregroup.in",
+    url: "/",
     siteName: "Vincitore Group",
     images: [
       {
-        url: "https://vincitoregroup.in/favicon.png",
-        width: 1200,
-        height: 1200,
+        url: "/projects/vincitore-sky/VincitoreSky-2.jpeg",
         alt: "Vincitore Group - Luxury Construction Projects",
       },
     ],
@@ -65,10 +63,10 @@ export const metadata = {
     title: "Vincitore Group | Luxury Builders in Ahmedabad",
     description:
       "Discover luxury living and premium construction projects with Vincitore Group in Ahmedabad.",
-    images: ["https://vincitoregroup.in/favicon.png"],
+    images: ["/projects/vincitore-sky/VincitoreSky-2.jpeg"],
   },
   alternates: {
-    canonical: "https://vincitoregroup.in/",
+    canonical: "/",
   },
 };
 
@@ -84,7 +82,13 @@ export default function Home() {
         ]}
         btnText="Explore Projects"
         btnHref="/projects"
-        video="https://res.cloudinary.com/dwriqxcdz/video/upload//q_auto,f_auto/v1760423832/landingVideo_cyi9aq.mp4"
+        image="https://res.cloudinary.com/dwriqxcdz/video/upload/so_2,w_1600,q_auto/v1760423832/landingVideo_cyi9aq.jpg"
+        video={{
+          desktop:
+            "https://res.cloudinary.com/dwriqxcdz/video/upload/ac_none,q_auto:eco,vc_h264,w_1280/v1760423832/landingVideo_cyi9aq.mp4",
+          mobile:
+            "https://res.cloudinary.com/dwriqxcdz/video/upload/ac_none,q_auto:eco,vc_h264,w_640/v1760423832/landingVideo_cyi9aq.mp4",
+        }}
       />
       <Stats1 />
       <Line />

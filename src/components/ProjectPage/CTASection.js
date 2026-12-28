@@ -18,21 +18,24 @@ const CTASection = ({ project }) => {
 
   return (
     <div
-      className="relative flex flex-col items-center justify-center text-center py-20"
-      style={{
-        backgroundImage: `url(${project.thumbnail1})`,
-        backgroundSize: "cover",
-        backgroundPosition: "center",
-      }}
+      className="relative flex flex-col items-center justify-center text-center overflow-hidden py-20"
     >
+      <Image
+        src={project.thumbnail1}
+        fill
+        sizes="100vw"
+        quality={60}
+        className="object-cover"
+        alt=""
+      />
       {/* Dark overlay */}
       <div className="absolute inset-0 bg-black opacity-80"></div>
 
       {/* Content */}
       <div className="relative flex flex-col items-center gap-6 text-white">
-        <h1 className="text-3xl md:text-5xl font-semibold max-w-3xl">
+        <h2 className="text-3xl md:text-5xl font-semibold max-w-3xl">
           {project.tagline.quate}
-        </h1>
+        </h2>
         <div className="flex flex-wrap justify-center items-center gap-3">
           <Link href={`/contact`}>
             <Button text="Get in Touch" outline noArrow />
@@ -62,6 +65,7 @@ const CTASection = ({ project }) => {
                         height={300}
                         width={300}
                         className="h-4 w-auto"
+                        alt=""
                       />
                       {ele}
                     </Link>

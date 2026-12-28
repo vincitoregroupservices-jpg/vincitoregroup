@@ -50,24 +50,26 @@ export default function ProjectHighlights({ project }) {
       {showTabs && (
         <div className="bg-gold-light relative rounded-full flex text-center text-xl font-medium cursor-pointer w-full md:w-[600px] mx-auto ">
           {hasResidential && (
-            <h1
+            <button
+              type="button"
               onClick={() => setCurrent(0)}
-              className={`w-[50%] py-3 rounded-full z-10 transition-colors duration-200 ${
+              className={`cursor-pointer w-[50%] py-3 rounded-full z-10 transition-colors duration-200 ${
                 current === 0 ? "text-black1" : "text-black1"
               }`}
             >
               Residential
-            </h1>
+            </button>
           )}
           {hasCommercial && (
-            <h1
+            <button
+              type="button"
               onClick={() => setCurrent(1)}
-              className={`w-[50%] py-3 rounded-full z-10 transition-colors duration-200 ${
+              className={`cursor-pointer w-[50%] py-3 rounded-full z-10 transition-colors duration-200 ${
                 current === 1 ? "text-black1" : "text-black1"
               }`}
             >
               Commercial
-            </h1>
+            </button>
           )}
           <span
             className={`absolute top-0 left-0 w-[50%] h-full bg-gold rounded-full transition-transform duration-300 ease-in-out`}
@@ -87,24 +89,26 @@ export default function ProjectHighlights({ project }) {
           </div>
 
           <div className="flex flex-col gap-1 items-center justify-center">
-            <h2 className="text-2xl text-black-2 font-medium">
+            <p className="text-2xl text-black-2 font-medium">
               {displayType.spaces}
-            </h2>
-            <p className="text-black-1 font-medium">{displayType.units}</p>
+            </p>
+            {displayType.units && (
+              <p className="text-black-1 font-medium">{displayType.units}</p>
+            )}
           </div>
 
           <div className="flex flex-col gap-1 items-center justify-center">
             <p className="text-black-1 font-medium">Sizes:</p>
-            <h2 className="text-3xl text-gold-dark font-semibold">
+            <p className="text-3xl text-gold-dark font-semibold">
               {displayType.sizeRange}
-            </h2>
+            </p>
           </div>
 
           <div className="flex flex-col gap-1 items-center justify-center">
             <p className="text-black-1 font-medium">Price Starting:</p>
-            <h2 className="text-3xl text-gold-dark font-semibold">
+            <p className="text-3xl text-gold-dark font-semibold">
               {displayType.priceFrom}
-            </h2>
+            </p>
           </div>
 
           {project.contact.length > 1 ? (

@@ -7,17 +7,17 @@ const TeamMember = ({ name, role, image }) => {
       <Image
         src={image}
         alt={name}
-        height={1000}
-        width={1000}
+        height={120}
+        width={120}
         className="h-[100px] w-[100px] md:h-[120px] md:w-[120px] rounded-full object-cover"
       />
       <div className="flex flex-col gap-1">
-        <h1 className="text-[18px] md:text-2xl font-semibold text-black-3">
+        <h3 className="text-[18px] md:text-2xl font-semibold text-black-3">
           {name}
-        </h1>
-        <h4 className="text-[13px] md:text-[15px] text-black-3 bg-gold-lighter w-fit px-3 py-1 rounded-[6px]">
+        </h3>
+        <p className="text-[13px] md:text-[15px] text-black-3 bg-gold-lighter w-fit px-3 py-1 rounded-[6px]">
           {role}
-        </h4>
+        </p>
       </div>
     </div>
   );

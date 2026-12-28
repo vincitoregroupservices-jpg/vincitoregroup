@@ -9,19 +9,19 @@ const Leader = () => {
         <div className="bg-gold-lighter-2 w-full h-fit rounded-t-full md:rounded-none md:rounded-l-full flex items-center justify-between flex-col md:flex-row">
           <Image
             src={"/team/Mr. Shailesh Patoliya.png"}
-            width={2000}
-            height={2000}
+            width={400}
+            height={400}
             className="rounded-full w-[400px] h-auto"
             alt="Mr. Shailesh Patoliya"
           />
           <div className="p-8 flex flex-col items-start justify-start gap-3">
             <div>
-              <h1 className="text-gold-dark text-3xl md:text-4xl font-medium">
+              <h3 className="text-gold-dark text-3xl md:text-4xl font-medium">
                 Mr. Shailesh Patoliya
-              </h1>
-              <h3 className="text-black-2 text-sm md:text-lg font-medium">
-                Founder & Managing Director of Vincitore Group
               </h3>
+              <p className="text-black-2 text-sm md:text-lg font-medium">
+                Founder & Managing Director of Vincitore Group
+              </p>
             </div>
             <p className="text-black-3 text-md font-normal">
               With over 10 years of experience in the real estate industry, Mr.
@@ -66,19 +66,19 @@ const Leader = () => {
           <div className="rounded-l-full gap-3 w-full h-fit flex items-center justify-between">
             <Image
               src={"/team/Mr. Shailesh Patoliya.png"}
-              width={2000}
-              height={2000}
+              width={120}
+              height={120}
               className="rounded-full w-[120px] h-auto"
               alt="Mr. Shailesh Patoliya"
             />
 
             <div className="flex flex-col gap-2">
-              <h1 className="text-gold-dark text-2xl font-medium">
+              <h3 className="text-gold-dark text-2xl font-medium">
                 Mr. Shailesh Patoliya
-              </h1>
-              <h3 className="text-black-2 text-sm font-medium">
-                Founder & Managing Director of Vincitore Group
               </h3>
+              <p className="text-black-2 text-sm font-medium">
+                Founder & Managing Director of Vincitore Group
+              </p>
               <div className="flex gap-2 cursor-pointer">
                 <Link href={"https://wa.me/917802926276"}>
                   <Image

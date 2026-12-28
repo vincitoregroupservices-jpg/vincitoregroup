@@ -33,7 +33,7 @@ const CTASection = ({ title, description, btnText, url }) => {
           />
         </div>
         <Image
-          src="/images/VincitoreLogoWithNameforCTA.svg"
+          src="/images/VincitoreLogoWithNameforCTA.webp"
           width={200}
           height={200}
           className="w-40 md:w-50 h-auto"

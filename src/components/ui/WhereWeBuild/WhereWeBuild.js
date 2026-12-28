@@ -6,8 +6,9 @@ import SectionTitle from "../SectionTitle/SectionTitle";
 const locations = [
   { name: "Hanspura", projects: 1, status: "Ready to Move" },
   { name: "Vastral", projects: 1, status: "Under Construction" },
-  { name: "Vastral", projects: 1, status: "Ready to Possession time" },
-  { name: "Hathijan", projects: 1, status: "Ready to Possession time" },
+  { name: "Vastral", projects: 1, status: "Ready to Move" },
+  { name: "Hathijan", projects: 1, status: "Ready to Move" },
+  { name: "Hathijan", projects: 1, status: "Under Construction" },
   { name: "Raipur Dabhoda", projects: 1, status: "Comming Soon" },
   { name: "New Vatva", projects: 1, status: "Under Construction" },
 ];

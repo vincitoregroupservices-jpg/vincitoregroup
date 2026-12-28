@@ -29,22 +29,24 @@ const Gallery = ({ project }) => {
 
       {/* Tabs Switch */}
       <div className="bg-gold-light relative rounded-full flex text-center text-xl font-medium cursor-pointer w-full md:w-[600px]">
-        <h1
+        <button
+          type="button"
           onClick={() => setCurrent(0)}
-          className={`w-[50%] py-3 rounded-full z-10 transition-colors duration-200 ${
+          className={`cursor-pointer w-[50%] py-3 rounded-full z-10 transition-colors duration-200 ${
             current === 0 ? "text-black1" : "text-black1"
           }`}
         >
           Photos
-        </h1>
-        <h1
+        </button>
+        <button
+          type="button"
           onClick={() => setCurrent(1)}
-          className={`w-[50%] py-3 rounded-full z-10 transition-colors duration-200 ${
+          className={`cursor-pointer w-[50%] py-3 rounded-full z-10 transition-colors duration-200 ${
             current === 1 ? "text-black1" : "text-black1"
           }`}
         >
           Videos
-        </h1>
+        </button>
         <span
           className={`absolute top-0 left-0 w-[50%] h-full bg-gold rounded-full transition-transform duration-300 ease-in-out`}
           style={{
@@ -70,12 +72,13 @@ const Gallery = ({ project }) => {
 
                 <Image
                   src={ele.src}
-                  alt={project.name}
+                  alt={`${project.name} photo ${index + 1}`}
                   fill
+                  sizes="(max-width: 768px) 100vw, 600px"
                   className={`object-cover object-center cursor-pointer transition-opacity duration-500 ${
                     loadedImages[index] ? "opacity-100" : "opacity-0"
                   }`}
-                  onLoadingComplete={() => handleImageLoad(index)}
+                  onLoad={() => handleImageLoad(index)}
                 />
               </CarouselItem>
             ))}

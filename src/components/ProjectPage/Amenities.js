@@ -3,7 +3,17 @@ import React, { useRef } from "react";
 import Image from "next/image";
 import Section from "../ui/Section/Section";
 import SectionTitle from "../ui/SectionTitle/SectionTitle";
-import styles from "./Amenities.module.css"; // make sure file name matches
+import localFont from "next/font/local";
+import styles from "./Amenities.module.css";
+
+// Holds only the icons used in data/projectData.js (the full font is 1 MB).
+// After adding a new icon name there, download a fresh copy from:
+// https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&icon_names=<all names, a-z, comma separated>
+const amenityIcons = localFont({
+  src: "../../fonts/amenity-icons.woff2",
+  display: "block",
+  preload: false,
+});
 
 const Amenities = ({ project }) => {
   const scrollRef = useRef(null);
@@ -26,7 +36,11 @@ const Amenities = ({ project }) => {
           {project.amenities.map((item, index) => (
             <div key={index} className={styles.amenityCard}>
               <div className="h-14 w-14 md:h-20 md:w-20 rounded-full flex items-center justify-center bg-gold">
-                <span className="material-symbols-outlined text-3xl w-auto text-[#111]">
+                <span
+                  aria-hidden="true"
+                  className={`${amenityIcons.className} text-3xl leading-none whitespace-nowrap text-[#111]`}
+                  style={{ fontFeatureSettings: '"liga"' }}
+                >
                   {item.icon}
                 </span>
               </div>

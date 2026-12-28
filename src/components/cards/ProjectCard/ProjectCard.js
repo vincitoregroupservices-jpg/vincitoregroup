@@ -27,9 +27,10 @@ const ProjectCard = ({
         <div className="relative">
           <Image
             src={`${imageUrl}`}
-            alt={title}
-            width={2000}
-            height={2000}
+            alt={`${title}, ${location}, Ahmedabad`}
+            width={480}
+            height={256}
+            sizes="(max-width: 640px) 100vw, 480px"
             className="w-full h-64 object-cover"
           />
           <div className="absolute top-3 left-3 bg-gold text-black-2 px-3 py-1 rounded-md font-medium text-sm">
@@ -56,10 +57,10 @@ const ProjectCard = ({
                 <span>
                   <Image
                     src={"/icons/location.svg"}
-                    width={1000}
-                    height={1000}
+                    width={16}
+                    height={16}
                     className="h-4 w-auto"
-                    alt="Project Card Image"
+                    alt=""
                   />
                 </span>
                 {location}
@@ -73,10 +74,10 @@ const ProjectCard = ({
                 {review}
                 <Image
                   src={"/icons/review_star_fill.svg"}
-                  height={1000}
-                  width={1000}
+                  height={20}
+                  width={20}
                   className="h-5 w-auto"
-                  alt="start-of-review"
+                  alt="stars"
                 />
               </div>
             </div>

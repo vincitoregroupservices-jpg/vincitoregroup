@@ -9,7 +9,7 @@ const companyInfo = {
     whatsapp: "https://wa.me/919512808909",
     facebook: "https://www.facebook.com/share/19o7C1AuQ1/?mibextid=wwXIfr",
     instagram:
-      "https://www.instagram.com/_vincitore_group_?igsh=MTltMHN0anFyZGo2Yw==",
+      "https://www.instagram.com/vincitore_group_/",
   },
   locations: [
     {
@@ -41,6 +41,11 @@ const companyInfo = {
       name: "SHIVALAY BUNGLOWS",
       place: "Naroda Dehgam Highway, Raipur",
       link: "https://maps.app.goo.gl/KkoucFZacN66LS9g9",
+    },
+    {
+      name: "VINCITORE THE CREST",
+      place: "HATHIJAN",
+      link: "https://maps.app.goo.gl/r4EWoX9sshitmYTx6",
     },
   ],
 };
@@ -122,6 +127,7 @@ const Footer = () => {
               href={companyInfo.socialLinks.whatsapp}
               target="_blank"
               rel="noopener noreferrer"
+              aria-label="Vincitore Group on WhatsApp"
               className="hover:text-gold-dark transition-all ease-in"
             >
               <FaWhatsapp />
@@ -130,6 +136,7 @@ const Footer = () => {
               href={companyInfo.socialLinks.facebook}
               target="_blank"
               rel="noopener noreferrer"
+              aria-label="Vincitore Group on Facebook"
               className="hover:text-gold-dark transition-all ease-in"
             >
               <FaFacebookF />
@@ -138,6 +145,7 @@ const Footer = () => {
               href={companyInfo.socialLinks.instagram}
               target="_blank"
               rel="noopener noreferrer"
+              aria-label="Vincitore Group on Instagram"
               className="hover:text-gold-dark transition-all ease-in"
             >
               <FaInstagram />
@@ -149,7 +157,7 @@ const Footer = () => {
       {/* Bottom Section */}
       <div className="bg-gold-lighter py-8 px-6 flex flex-col md:flex-row items-center justify-center gap-3 text-center">
         <Image
-          src="/vincitore-golden.svg"
+          src="/vincitore-golden.webp"
           alt="Vincitore Logo"
           width={100}
           height={40}
@@ -157,15 +165,17 @@ const Footer = () => {
         />
         <div>
           <p className="text-lg md:text-xl font-medium">
-            © 2025 Vincitore Group
+            © {new Date().getFullYear()} Vincitore Group
           </p>
           <div className="flex justify-center items-center gap-5 text-sm md:text-base">
-            <Link href="#" className="underline hover:text-gold-dark">
-              Privacy Policy
-            </Link>
-            <Link href="#" className="underline hover:text-gold-dark">
-              Terms of Service
-            </Link>
+            <a
+              href="/documents/vincitore-group-trademark-certificate.pdf"
+              target="_blank"
+              rel="noopener"
+              className="underline hover:text-gold-dark"
+            >
+              Registered Trademark Certificate
+            </a>
           </div>
         </div>
       </div>

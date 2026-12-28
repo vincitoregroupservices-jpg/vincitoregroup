@@ -6,9 +6,10 @@ import HeroSection from "@/components/ui/HeroSection/HeroSection";
 import Line from "@/components/ui/Line/Line";
 
 export const metadata = {
+  alternates: { canonical: "/contact" },
   title: "Contact Us | Vincitore Group",
   description:
-    "Get in touch with Vincitore Group — your trusted partner in real estate and construction. Have questions about our projects, investments, or collaborations? We’re here to help you every step of the way.",
+    "Call +91 95128 08909 or send an enquiry to book a site visit, ask about prices or get project details from Vincitore Group, Ahmedabad.",
   keywords: [
     "Vincitore Group",
     "Contact Vincitore",

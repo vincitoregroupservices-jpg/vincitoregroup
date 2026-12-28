@@ -13,7 +13,7 @@ const WhyChooseVincitoreGroup = () => {
       <Section className="items-center">
         <SectionTitle text="Why Choose Vincitore Group?" />
         <Description text="Because your vision deserves more than just a building — it deserves a masterpiece. At Vincitore Group, we bring together expertise, innovation, and a passion for excellence to create spaces that stand the test of time." />
-        <div className="grid gap-5 grid-cols-2 sm:grid-cols-2 xl:grid-cols-3 justify-center items-center w-full">
+        <div className="grid gap-3 md:gap-5 grid-cols-2 lg:grid-cols-3 w-full">
           {features.map((feature, index) => (
             <FeatureCard
               key={index}
@@ -24,7 +24,7 @@ const WhyChooseVincitoreGroup = () => {
           ))}
         </div>
 
-        <Link href="about" className="flex justify-center">
+        <Link href="/about" className="flex justify-center">
           <Button text="Discover the Vincitore Difference" />
         </Link>
       </Section>

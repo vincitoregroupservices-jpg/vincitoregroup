@@ -4,12 +4,12 @@ import DirectContacts from "@/components/ui/DirectContacts/DirectContacts";
 import HeroSection from "@/components/ui/HeroSection/HeroSection";
 import Line from "@/components/ui/Line/Line";
 import WhereWeBuild from "@/components/ui/WhereWeBuild/WhereWeBuild";
-import Image from "next/image";
 
 export const metadata = {
-  title: "Territories We Serve | Vincitore Group",
+  alternates: { canonical: "/territory" },
+  title: "Project Locations | Vincitore Group",
   description:
-    "Explore Vincitore Group’s growing footprint across prime locations in India. We build landmarks that inspire trust, elevate lifestyles, and blend luxury with sustainability.",
+    "See every Vincitore Group project on the map: Hathijan, Vastral, New Vatva, Hanspura and Naroda Dehgam Highway, Ahmedabad.",
   keywords: [
     "Vincitore Group Locations",
     "Territories We Serve",
@@ -24,7 +24,7 @@ export const metadata = {
     title: "Territories We Serve | Vincitore Group",
     description:
       "Discover where Vincitore Group builds excellence — from premium residential projects to landmark commercial spaces across India.",
-    url: "https://www.vincitoregroup.in/territories",
+    url: "https://www.vincitoregroup.in/territory",
     siteName: "Vincitore Group",
     images: [
       {

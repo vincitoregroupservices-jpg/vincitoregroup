@@ -9,8 +9,8 @@ export async function POST(request) {
     const transporter = nodemailer.createTransport({
       service: "gmail",
       auth: {
-        user: "vincitoregroup07@gmail.com",
-        pass: "wmwo nvfd sgli jvbh",
+        user: process.env.EMAIL_USER,
+        pass: process.env.EMAIL_PASS,
       },
     });
 

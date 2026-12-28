@@ -8,9 +8,8 @@ import {
   SelectItem,
   SelectTrigger,
 } from "@/components/ui/select";
-import gsap from "gsap";
 import Image from "next/image";
-import React, { useEffect, useRef, useState } from "react";
+import React, { useState } from "react";
 import { toast, ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 
@@ -73,8 +72,8 @@ const InvestForm = () => {
 
         <div className="flex flex-row justify-center gap-5">
           <Image
-            height={1000}
-            width={1000}
+            height={300}
+            width={400}
             src={"/images/hand-shake.png"}
             alt="Hand Shake"
             className="w-[400px] h-[300px] rounded-2xl hidden md:flex"

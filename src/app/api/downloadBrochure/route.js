@@ -15,8 +15,8 @@ export async function POST(req) {
     const transporter = nodemailer.createTransport({
       service: "gmail",
       auth: {
-        user: "vincitoregroup07@gmail.com", // set in .env.local
-        pass: "wmwo nvfd sgli jvbh", // app password, not regular password
+        user: process.env.EMAIL_USER,
+        pass: process.env.EMAIL_PASS,
       },
     });
 
