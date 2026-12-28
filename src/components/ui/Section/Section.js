@@ -1,32 +1,38 @@
 "use client";
 import React, { useEffect, useRef } from "react";
-import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
 
-gsap.registerPlugin(ScrollTrigger);
-
+// Fades the section's children in once, when it first scrolls into view.
+// Content already on screen is left alone, so nothing flashes on load.
 const Section = ({ children, id, label, className = "" }) => {
   const sectionRef = useRef(null);
 
   useEffect(() => {
     const el = sectionRef.current;
+    if (
+      el.parentElement.closest("[data-reveal]") ||
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches ||
+      el.getBoundingClientRect().top < window.innerHeight
+    ) {
+      return;
+    }
 
-    gsap.from(el.children, {
-      opacity: 0,
-      y: 50,
-      duration: 1,
-      stagger: 0.2,
-      ease: "power3.out",
-      scrollTrigger: {
-        trigger: el,
-        start: "top 80%",
-        toggleActions: "play none none reverse",
+    el.classList.add("reveal");
+    let timer;
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (!entry.isIntersecting) return;
+        observer.disconnect();
+        el.classList.add("reveal-in");
+        timer = setTimeout(() => el.classList.remove("reveal", "reveal-in"), 1200);
       },
-    });
+      { rootMargin: "0px 0px -10% 0px" }
+    );
+    observer.observe(el);
 
-    // cleanup
     return () => {
-      ScrollTrigger.getAll().forEach((trigger) => trigger.kill());
+      observer.disconnect();
+      clearTimeout(timer);
+      el.classList.remove("reveal", "reveal-in");
     };
   }, []);
 
@@ -35,6 +41,7 @@ const Section = ({ children, id, label, className = "" }) => {
       ref={sectionRef}
       id={id}
       aria-label={label}
+      data-reveal
       className={`flex flex-col gap-5 px-4 sm:px-8 md:px-16 lg:px-24 xl:px-32 ${className}`}
     >
       {children}

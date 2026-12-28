@@ -6,9 +6,10 @@ import HeroSection from "@/components/ui/HeroSection/HeroSection";
 import Line from "@/components/ui/Line/Line";
 
 export const metadata = {
+  alternates: { canonical: "/about" },
   title: "About Us | Vincitore Group",
   description:
-    "Discover the story of Vincitore Group — a visionary real estate developer building timeless spaces that go beyond boundaries. Learn about our mission, values, leadership, and legacy of excellence.",
+    "Meet the leadership team, vision and values behind Vincitore Group, a real estate developer building homes, bungalows and shops in Ahmedabad.",
   keywords: [
     "Vincitore Group",
     "About Vincitore",

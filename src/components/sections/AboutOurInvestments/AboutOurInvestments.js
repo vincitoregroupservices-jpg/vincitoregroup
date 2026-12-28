@@ -13,8 +13,9 @@ const AboutOurInvestments = () => {
         {/* Image */}
         <div className="w-full md:w-1/2">
           <Image
-            width={2000}
-            height={2000}
+            width={750}
+            height={512}
+            sizes="(max-width: 768px) 100vw, 50vw"
             src="/images/investment.jpg"
             alt="Investment Opportunities"
             className="rounded-2xl shadow-lg h-[100%] w-auto object-fit"
@@ -39,8 +40,8 @@ const AboutOurInvestments = () => {
             <div className="flex items-center justify-start gap-3 text-[#222]">
               <Image
                 src={"/icons/ConsistentReturns.svg"}
-                width={2000}
-                height={2000}
+                width={40}
+                height={40}
                 alt="ConsistentReturns"
                 className="w-10 h-auto"
               />
@@ -50,8 +51,8 @@ const AboutOurInvestments = () => {
               <Image
                 alt="LowRisk"
                 src={"/icons/LowRisk.svg"}
-                width={2000}
-                height={2000}
+                width={40}
+                height={40}
                 className="w-10 h-auto"
               />
               Low Risk
@@ -60,8 +61,8 @@ const AboutOurInvestments = () => {
               <Image
                 alt="TrustedPartnerships"
                 src={"/icons/TrustedPartnerships.svg"}
-                width={2000}
-                height={2000}
+                width={40}
+                height={40}
                 className="w-10 h-auto"
               />
               Trusted Partnerships

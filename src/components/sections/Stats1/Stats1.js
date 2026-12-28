@@ -10,22 +10,22 @@ const Stats1 = () => {
         <Stats
           stats={[
             {
-              value: "7+",
+              value: 9,
               label: "Masterpiece Projects",
               punch: "+",
               decimalPlaces: 0,
             },
             {
-              value: "10+",
+              value: 10,
               label: "Years of Experience",
               punch: "+",
               decimalPlaces: 0,
             },
             {
-              value: "2.1M+",
-              label: "Sq. Ft. Under Construction",
+              value: 2.55,
+              label: "Sq. Ft. Delivered Construction",
               punch: "M+",
-              decimalPlaces: 1,
+              decimalPlaces: 2,
             },
           ]}
         />

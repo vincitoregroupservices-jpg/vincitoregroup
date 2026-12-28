@@ -3,14 +3,14 @@ import React from "react";
 
 const FeatureCard = ({ title, description, image }) => {
   return (
-    <div className="relative group h-[230px] md:w-[300px] md:h-[350px] overflow-hidden rounded-lg cursor-pointer bg-black-">
+    <div className="relative group w-full h-[230px] md:h-[350px] overflow-hidden rounded-lg">
       {/* Background Image */}
       <Image
         src={image}
         alt={title}
-        height={200}
-        width={200}
-        className="object-cover h-full w-full transition-transform duration-300 group-hover:scale-110"
+        fill
+        sizes="(max-width: 1280px) 50vw, 33vw"
+        className="object-cover transition-transform duration-300 group-hover:scale-110"
       />
 
       {/* Overlay (dark gradient) */}

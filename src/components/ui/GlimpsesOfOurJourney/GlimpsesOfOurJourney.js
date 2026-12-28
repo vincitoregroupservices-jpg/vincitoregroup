@@ -2,7 +2,6 @@ import React from "react";
 import Section from "../Section/Section";
 import Image from "next/image";
 import Stats from "../Stats/Stats";
-import { Marquee } from "../marquee";
 import {
   ScrollVelocityContainer,
   ScrollVelocityRow,
@@ -31,15 +30,16 @@ const GlimpsesOfOurJourney = () => {
     <Section className="flex items-center justify-center mb-10">
       <Image
         src={"/images/Glimpses.png"}
-        width={1000}
-        height={1000}
+        width={901}
+        height={402}
+        sizes="80vw"
         alt="Glimpses"
         className="w-[80vw] h-[auto] object-cover"
       />
-      <h1 className="text-4xl font-light text-black-3 text-center md:w-full w-[70%]">
+      <h2 className="text-4xl font-light text-black-3 text-center md:w-full w-[70%]">
         Turning Vision{" "}
         <span className="font-medium text-gold-dark">into Reality.</span>
-      </h1>
+      </h2>
       <p className="font-light text-black-3 text-2xl text-center">
         At Vincitore, every project tells a story of trust, excellence, and
         lasting value. Here are some of our milestones that define who we are.
@@ -47,27 +47,27 @@ const GlimpsesOfOurJourney = () => {
       <Stats
         stats={[
           {
-            value: "7+",
-            label: "Total Projects (still Continue)",
+            value: 9,
+            label: "Masterpiece Projects",
             punch: "+",
           },
           {
-            value: "2.1",
-            label: "Sq. Ft. Under Construction",
+            value: 2.55,
+            label: "Sq. Ft. Delivered Construction",
             punch: "M+",
-            decimalPlaces: 1
+            decimalPlaces: 2
           },
           {
-            value: "90",
+            value: 90,
             label: "Client Retention",
             punch: "%",
           },
         ]}
       />
-      <h1 className="text-4xl mt-5 font-light text-black-3 text-center md:w-full w-[70%]">
+      <h2 className="text-4xl mt-5 font-light text-black-3 text-center md:w-full w-[70%]">
         Glimpses of{" "}
         <span className="font-medium text-gold-dark">Our Journey.</span>
-      </h1>
+      </h2>
       <ScrollVelocityContainer className="w-full">
         <ScrollVelocityRow baseVelocity={6} direction={1} className="py-1">
           {images[0].map((src, index) => (
@@ -75,8 +75,8 @@ const GlimpsesOfOurJourney = () => {
               key={index}
               src={src}
               alt={`Gallery ${index + 1}`}
-              width={600}
-              height={400}
+              width={240}
+              height={160}
               className="mx-1 inline-block h-40 w-60 rounded-sm object-cover shadow-sm"
             />
           ))}
@@ -87,8 +87,8 @@ const GlimpsesOfOurJourney = () => {
               key={index}
               src={src}
               alt={`Gallery ${index + 1}`}
-              width={600}
-              height={400}
+              width={240}
+              height={160}
               className="mx-1 inline-block h-40 w-60 rounded-sm object-cover shadow-sm"
             />
           ))}

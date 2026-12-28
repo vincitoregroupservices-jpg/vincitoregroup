@@ -15,8 +15,8 @@ const RERACompliance = ({ project }) => {
           <Image
             src={`/Rera_QR/${project.rera.qr}`}
             alt="RERA QR Code"
-            width={500}
-            height={500}
+            width={200}
+            height={200}
             className="h-[200px] w-[200px] object-contain rounded-2xl"
           />
         </div>

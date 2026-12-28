@@ -7,7 +7,7 @@ const projectData = [
     name: "Vincitore Sky",
     contact: ["+919512808909"],
     status: "Ready to Move",
-    interest: ["Buy", "Invest", "Lease"],
+    interest: ["Buy", "Invest"],
     type: ["3BHK", "4BHK", "Showrooms", "Shop"],
     typeSummary: ["4 BHK & 3 BHK Luxury Flats", "Shops & Showrooms Available"],
     tagline: {
@@ -104,8 +104,8 @@ const projectData = [
     thumbnail1: "/projects/vincitore-rivera/VincitoreRivera-3.jpeg",
     thumbnail2: "/projects/vincitore-rivera/VincitoreRivera-4.jpeg",
     contact: ["+919512808909"],
-    status: "Under Construction",
-    interest: ["Buy", "Invest", "Lease"],
+    status: "Ready to Move",
+    interest: ["Buy", "Invest"],
     type: ["3BHK", "Shop"],
     typeSummary: ["3 BHK Luxury Flats", "Shops & Showrooms Available"],
     tagline: {
@@ -130,7 +130,7 @@ const projectData = [
       "Metro Station within 1 km",
     ],
     Why: [
-      "Under-Construction 3 BHK Luxury Apartments",
+      "Ready-to-Move 3 BHK Luxury Apartments",
       "Strategically Located Near Vastral",
       "Shops & Showrooms for Convenience",
       "World-Class Amenities & Beautiful Landscapes",
@@ -212,7 +212,7 @@ const projectData = [
     thumbnail2: "/projects/vincitore-vintage/VincitoreVintage-4.jpg",
     contact: ["+919512808909"],
     status: "Under Construction",
-    interest: ["Buy", "Invest", "Lease"],
+    interest: ["Buy", "Invest"],
     type: ["3BHK", "Shop"],
     typeSummary: ["3 BHK Luxury Flats", "Shops & Showrooms Available"],
     tagline: {
@@ -311,8 +311,8 @@ const projectData = [
     thumbnail1: "/projects/vincitore-valley/VincitoreValley-4.jpg",
     thumbnail2: "/projects/vincitore-valley/VincitoreValley-2.jpg",
     contact: ["+919512808909"],
-    status: "Under Construction",
-    interest: ["Buy", "Invest", "Lease"],
+    status: "Ready to Move",
+    interest: ["Buy", "Invest"],
     type: ["3BHK", "2BHK", "Shop"],
     typeSummary: ["3 BHK & 2 BHK Luxury Flats", "Shops & Showrooms Available"],
     tagline: {
@@ -340,7 +340,7 @@ const projectData = [
     ],
 
     Why: [
-      "Newly Launched 3 & 2 BHK Luxury Homes",
+      "Ready-to-Move 3 & 2 BHK Luxury Homes",
       "Prime Location with Easy Accessibility",
       "Integrated Shops & Showrooms",
       "Modern Amenities & Lush Green Surroundings",
@@ -452,7 +452,7 @@ const projectData = [
     thumbnail2: "/projects/the-7-vincitore/The7Vincitore-3.jpeg",
     contact: ["+919512808909"],
     status: "Under Construction",
-    interest: ["Buy", "Invest", "Lease"],
+    interest: ["Buy", "Invest"],
     type: ["3BHK", "2BHK", "Shop"],
     typeSummary: ["3 & 2 BHK Luxury Flats", "Shops & Showrooms Available"],
     tagline: {
@@ -547,7 +547,7 @@ const projectData = [
     thumbnail2: "/projects/shivalay-bunglols/ShivalayBunglols-4.jpg",
     contact: ["+919512808909"],
     status: "Under Construction",
-    interest: ["Buy", "Invest", "Lease"],
+    interest: ["Buy", "Invest"],
     type: ["5BHK"],
     typeSummary: ["5 BHK Super Luxury Bunglow", "Exclusive Gated Community"],
     tagline: {
@@ -579,7 +579,7 @@ const projectData = [
       spaces: "5 BHK Super Luxury Bunglow",
       units: "21 Super Luxury Units",
       sizeRange: "668 to 842 sq. yards",
-      priceFrom: "₹3.50* Cr.",
+      priceFrom: "₹4.50* Cr.",
     },
     amenities: [
       { label: "Gym", icon: "fitness_center" },
@@ -613,6 +613,134 @@ const projectData = [
       { src: "/projects/shivalay-bunglols/ShivalayBunglols-7.jpg" },
     ],
     brochure: "/projects/shivalay-bunglols/ShivalayBunglols.pdf",
+  },
+  {
+    slug: "vincitore-the-crest",
+    name: "Vincitore The Crest",
+    thumbnail:
+      "https://res.cloudinary.com/ttf5pq7w/image/upload/f_auto,q_auto,w_1920/v1798477905/vincitore/vincitore-the-crest/01-front-left.jpg",
+    thumbnail1:
+      "https://res.cloudinary.com/ttf5pq7w/image/upload/f_auto,q_auto,w_1920/v1798477906/vincitore/vincitore-the-crest/03-front-right-evening.jpg",
+    thumbnail2:
+      "https://res.cloudinary.com/ttf5pq7w/image/upload/f_auto,q_auto,w_1920/v1798477908/vincitore/vincitore-the-crest/06-aerial.jpg",
+    contact: ["+919512808909"],
+    status: "Under Construction",
+    interest: ["Buy", "Invest"],
+    type: ["3BHK", "2BHK", "Shop"],
+    typeSummary: ["3 & 2 BHK Luxury Flats", "Shops & Showrooms Available"],
+    tagline: {
+      quate: "Rise to the Crest of Refined Living.",
+      heading: "Where Luxury Reaches Its Peak",
+      description:
+        "Vincitore The Crest brings 3 & 2 BHK luxury homes and shops to Hathijan, with landscaped greens and modern amenities close to S.P. Ring Road.",
+    },
+    location:
+      "Vincitore The Crest, Next to Vincitore Valley, Back to Kaveri Farm, Hathijan, Ahmedabad, 382445",
+    locationSummary: "Hathijan",
+    locationLink: "https://maps.app.goo.gl/r4EWoX9sshitmYTx6",
+    locationEmbed:
+      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3673.9697344421593!2d72.652236474553!3d22.951341718983937!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e890064ea3473%3A0xccdd997ded6d77a0!2sVincitore%20The%20Crest!5e0!3m2!1sen!2sin!4v1798478279652!5m2!1sen!2sin",
+    coordinates: { lat: 22.9513368, lng: 72.6548114 },
+    locationAdvantages: [
+      "S.P. Ring Road just 200m away",
+      "School within 250m",
+      "Petrol Pump at 250m",
+      "Restaurant only 400m away",
+      "D-Mart within 1 km",
+    ],
+    Why: [
+      "3 & 2 BHK Luxury Homes with Shops in One Landmark",
+      "Prime Hathijan Location, 200m from S.P. Ring Road",
+      "Landscaped Garden, Waterbody & Children Play Area",
+      "RERA Registered Project with 30+ Modern Amenities",
+    ],
+    commercial: {
+      spaces: "Shops & Showrooms",
+      sizeRange: "502 to 851 sq. ft",
+      priceFrom: "₹62.75* Lakhs",
+    },
+    residential: {
+      spaces: "3 & 2 BHK Luxury Apartments + Alloted Parking",
+      units: "168 Luxury Units",
+      sizeRange: "171 to 233 sq. yards",
+      priceFrom: "₹41.89* Lakhs",
+    },
+    amenities: [
+      { label: "Alloted Car Parking", icon: "local_parking" },
+      { label: "Outdoor Catering Kitchen", icon: "kitchen" },
+      { label: "Waterbody", icon: "water" },
+      { label: "Indoor Gym", icon: "fitness_center" },
+      { label: "Garden", icon: "park" },
+      { label: "Party Function Flooring Area", icon: "cake" },
+      { label: "Indoor Games", icon: "sports_esports" },
+      { label: "Temple", icon: "temple_buddhist" },
+      { label: "Seating Area with Pergola", icon: "deck" },
+      { label: "Common Toilet Block", icon: "wc" },
+      { label: "Block Entrance Foyer", icon: "door_front" },
+      { label: "Handicap Toilet & Ramp", icon: "accessible" },
+      { label: "Society Office", icon: "business" },
+      { label: "Residential Pedestrian Entry Gate", icon: "directions_walk" },
+      { label: "Lawn Area", icon: "park" },
+      { label: "Rubberized Children Play Area", icon: "child_friendly" },
+      { label: "Covered Swing Area in Roof", icon: "deck" },
+      {
+        label: "Evergreen Flowering Plants with Decorative Light",
+        icon: "park",
+      },
+      { label: "Path-Way", icon: "stairs" },
+      { label: "School Bus Pickup Drop Off Zone", icon: "school" },
+      { label: "Walkway", icon: "stairs" },
+      { label: "Garden with Seating", icon: "park" },
+      { label: "Senior Citizen Sitting Area", icon: "elderly" },
+      {
+        label: "Bird Attracting & Shade Giving Trees on Boundary",
+        icon: "park",
+      },
+      { label: "Residential Exit Gate", icon: "door_front" },
+      { label: "Gas Line", icon: "gas_meter" },
+      { label: "Security Cabin", icon: "security" },
+      { label: "Fire Safety", icon: "fire_extinguisher" },
+      { label: "Solar System", icon: "solar_power" },
+      { label: "Street Light", icon: "light" },
+      { label: "CCTV Camera", icon: "videocam" },
+      { label: "Bore & Municipal Water", icon: "water_drop" },
+      { label: "Generator", icon: "bolt" },
+    ],
+    rera: {
+      reraNumber: "MAA17641",
+      reraLink:
+        "https://gujrera.gujarat.gov.in/#/project-preview?id=MzI3NTM=",
+      qr: "vincitore-the-crest.png",
+    },
+    gallery: [
+      {
+        src: "https://res.cloudinary.com/ttf5pq7w/image/upload/f_auto,q_auto,w_1920/v1798477905/vincitore/vincitore-the-crest/01-front-left.jpg",
+      },
+      {
+        src: "https://res.cloudinary.com/ttf5pq7w/image/upload/f_auto,q_auto,w_1920/v1798477906/vincitore/vincitore-the-crest/02-front.jpg",
+      },
+      {
+        src: "https://res.cloudinary.com/ttf5pq7w/image/upload/f_auto,q_auto,w_1920/v1798477906/vincitore/vincitore-the-crest/03-front-right-evening.jpg",
+      },
+      {
+        src: "https://res.cloudinary.com/ttf5pq7w/image/upload/f_auto,q_auto,w_1920/v1798477906/vincitore/vincitore-the-crest/04-side-view.jpg",
+      },
+      {
+        src: "https://res.cloudinary.com/ttf5pq7w/image/upload/f_auto,q_auto,w_1920/v1798477905/vincitore/vincitore-the-crest/05-entrance-gate.jpg",
+      },
+      {
+        src: "https://res.cloudinary.com/ttf5pq7w/image/upload/f_auto,q_auto,w_1920/v1798477908/vincitore/vincitore-the-crest/06-aerial.jpg",
+      },
+      {
+        src: "https://res.cloudinary.com/ttf5pq7w/image/upload/f_auto,q_auto,w_1920/v1798477906/vincitore/vincitore-the-crest/07-top-floors.jpg",
+      },
+      {
+        src: "https://res.cloudinary.com/ttf5pq7w/image/upload/f_auto,q_auto,w_1920/v1798477908/vincitore/vincitore-the-crest/08-balcony.jpg",
+      },
+      {
+        src: "https://res.cloudinary.com/ttf5pq7w/image/upload/f_auto,q_auto,w_1920/v1798477905/vincitore/vincitore-the-crest/09-garden.jpg",
+      },
+    ],
   },
 ];
 

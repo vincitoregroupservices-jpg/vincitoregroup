@@ -9,8 +9,9 @@ const VisionMissionCards = () => {
         {/* Background Image */}
         <Image
           src={"/images/ontime.jpeg"}
-          alt={"Vission"}
+          alt={"Vision"}
           fill
+          sizes="300px"
           className="object-cover transition-transform duration-300 group-hover:scale-110 -z-2"
         />
 
@@ -37,8 +38,9 @@ const VisionMissionCards = () => {
         {/* Background Image */}
         <Image
           src={"/images/craftsmanship.png"}
-          alt={"Vission"}
+          alt={"Mission"}
           fill
+          sizes="300px"
           className="object-cover transition-transform duration-300 group-hover:scale-110 -z-2"
         />
 

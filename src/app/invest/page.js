@@ -6,9 +6,9 @@ import HeroSection from "@/components/ui/HeroSection/HeroSection";
 import Line from "@/components/ui/Line/Line";
 
 export const metadata = {
-  title: "Invest with Vincitore Group | Real Estate Investment Opportunities",
+  title: "For Investment | Vincitore Group",
   description:
-    "Explore premium real estate investment opportunities with Vincitore Group. Invest smart and grow with trusted experts in construction, development, and property investment.",
+    "Invest in flats, bungalows, shops and showrooms in Ahmedabad with Vincitore Group. See the opportunities and talk to our team.",
   keywords: [
     "Vincitore Group",
     "Real Estate Investment",

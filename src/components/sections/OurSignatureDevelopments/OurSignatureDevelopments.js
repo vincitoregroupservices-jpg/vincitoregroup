@@ -2,47 +2,46 @@
 import ProjectCard from "@/components/cards/ProjectCard/ProjectCard";
 import Section from "@/components/ui/Section/Section";
 import SectionTitle from "@/components/ui/SectionTitle/SectionTitle";
-import React, { useRef, useEffect } from "react";
+import React, { useEffect } from "react";
+import useEmblaCarousel from "embla-carousel-react";
 import styles from "./OurSignatureDevelopments.module.css";
 import CTASection from "@/components/ui/CTASection/CTASection";
 import { projectData } from "@/lib/projectsData";
 
 const OurSignatureDevelopments = () => {
-  const carouselRef = useRef(null);
+  // Loops endlessly by repositioning the same cards, with no duplicates
+  const [carouselRef, carousel] = useEmblaCarousel({
+    loop: true,
+    align: "start",
+  });
 
-  // Number of items to duplicate at start and end
-  const duplicateCount = projectData.length;
-
-  // Combine original and duplicated items
-  const extendedProjectData = [
-    ...projectData.slice(-duplicateCount),
-    ...projectData, // Original items
-    ...projectData.slice(0, duplicateCount),
-    ...projectData.slice(-duplicateCount),
-    ...projectData, // Original items
-    ...projectData.slice(0, duplicateCount),
-    ...projectData.slice(-duplicateCount),
-    ...projectData, // Original items
-    ...projectData.slice(0, duplicateCount),
-  ];
-
-  const scrollLeft = () => {
-    carouselRef.current.scrollBy({ left: -400, behavior: "smooth" });
-  };
-
-  const scrollRight = () => {
-    carouselRef.current.scrollBy({ left: 400, behavior: "smooth" });
-  };
+  // Sideways trackpad swipes move one card at a time
+  useEffect(() => {
+    if (!carousel) return;
+    const el = carousel.rootNode();
+    let lastMove = 0;
+    const handleWheel = (e) => {
+      if (Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return;
+      e.preventDefault();
+      if (Math.abs(e.deltaX) < 10 || e.timeStamp - lastMove < 400) return;
+      lastMove = e.timeStamp;
+      if (e.deltaX > 0) carousel.scrollNext();
+      else carousel.scrollPrev();
+    };
+    el.addEventListener("wheel", handleWheel, { passive: false });
+    return () => el.removeEventListener("wheel", handleWheel);
+  }, [carousel]);
 
   return (
     <>
       <Section className="items-center relative">
         <SectionTitle text="Our Signature Developments" />
         <div className={styles.carousel} ref={carouselRef}>
-          {extendedProjectData.map((data, index) => (
+          <div className={styles.track}>
+          {projectData.map((data) => (
             <ProjectCard
               className={styles.projectCard}
-              key={`${data.slug}-${index}`} // Unique key for duplicated items
+              key={data.slug}
               title={data.title}
               location={data.location}
               category_title_1={data.category_title_1}
@@ -57,16 +56,19 @@ const OurSignatureDevelopments = () => {
               slug={data.slug}
             />
           ))}
+          </div>
         </div>
         <button
           className={`${styles.scrollBtn} ${styles.left}`}
-          onClick={scrollLeft}
+          onClick={() => carousel?.scrollPrev()}
+          aria-label="Previous project"
         >
           ←
         </button>
         <button
           className={`${styles.scrollBtn} ${styles.right}`}
-          onClick={scrollRight}
+          onClick={() => carousel?.scrollNext()}
+          aria-label="Next project"
         >
           →
         </button>
